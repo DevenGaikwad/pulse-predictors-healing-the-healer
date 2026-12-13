@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">Pulse Predictors evidence tracks</title><desc id="desc">The A4H archived ECG classification study moves from MIT-BIH and recorded split to four classifiers and archived evaluation. The later hardware work covers two acquisition concepts and the Navonmesh evidence.</desc>
+<rect width="1200" height="640" fill="#FFFFFF"/>
+<text x="56" y="63" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" fill="#203447" text-anchor="start">Pulse Predictors</text>
+<text x="56" y="98" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#3F566A" text-anchor="start">ECG model study and later sensor prototyping</text>
+<text x="56" y="154" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#314F70" text-anchor="start">A4H · ARCHIVED CLASSIFIER EXPERIMENT</text>
+<rect x="56" y="177" width="206" height="112" rx="10" fill="#EDF6FB" stroke="#8AA2B3" stroke-width="2"/>
+<text x="159.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">MIT-BIH ECG</text>
+<text x="159.0" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">48 excerpts in dataset</text>
+<rect x="350" y="177" width="206" height="112" rx="10" fill="#EDF6FB" stroke="#8AA2B3" stroke-width="2"/>
+<text x="453.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Recorded split</text>
+<text x="453.0" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">33 train · 15 evaluation</text>
+<rect x="644" y="177" width="206" height="112" rx="10" fill="#EDF6FB" stroke="#8AA2B3" stroke-width="2"/>
+<text x="747.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Four classifiers</text>
+<text x="747.0" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">Compare four models</text>
+<rect x="938" y="177" width="206" height="112" rx="10" fill="#EDF6FB" stroke="#8AA2B3" stroke-width="2"/>
+<text x="1041.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Archived metrics</text>
+<text x="1041.0" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">ROC and scores</text>
+<polyline points="262,233 350,233" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="350,233 338.0,238.5 338.0,227.5" fill="#3F566A"/>
+<polyline points="556,233 644,233" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="644,233 632.0,238.5 632.0,227.5" fill="#3F566A"/>
+<polyline points="850,233 938,233" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="938,233 926.0,238.5 926.0,227.5" fill="#3F566A"/>
+<text x="56" y="337" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#315C4A" text-anchor="start">NAVONMESH · LATER HARDWARE EXPLORATION</text>
+<rect x="56" y="366" width="306" height="112" rx="10" fill="#EDF6F1" stroke="#8AA2B3" stroke-width="2"/>
+<text x="209.0" y="419.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Electrical sensing</text>
+<text x="209.0" y="445.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">AD8232 ECG front end</text>
+<rect x="447" y="366" width="306" height="112" rx="10" fill="#EDF6F1" stroke="#8AA2B3" stroke-width="2"/>
+<text x="600.0" y="419.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Optical and display</text>
+<text x="600.0" y="445.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">MAX30102 and display design</text>
+<rect x="838" y="366" width="306" height="112" rx="10" fill="#EDF6F1" stroke="#8AA2B3" stroke-width="2"/>
+<text x="991.0" y="419.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Prototype evidence</text>
+<text x="991.0" y="445.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">Bench images and poster</text>
+<text x="56" y="535" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#203447" text-anchor="start">Separate evidence tracks</text>
+<text x="56" y="569" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#3F566A" text-anchor="start">The hardware work followed the archived ML experiment. Bench evidence documents sensing and display.</text>
+</svg>

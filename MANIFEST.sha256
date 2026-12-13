@@ -1,10 +1,11 @@
-120cf86d21c64c79e67955f30bc949cdbf5781ae6d40dc32fd902c5a999637fa  ./README.md
+ace9dbd8917e70d8d9a59dcdf7a8832d8a63016226ff8f3053f8ca87e929265a  ./README.md
 45d5fe90ec8b9815dd0b79151d08fa8e8471dc7da034a5693532483211ce3244  ./docs/figures/forest-estimators.webp
 7c5adb640c299c889940e70f89c2a78f07f4040928ffdb9add3e96aec9589490  ./docs/figures/logistic-roc.webp
 b86c61bb0b923837eaa833a0438d8dab8c3a5f9af07fccbbb0cd7b29cb513b6e  ./docs/figures/logistic-threshold.webp
 2d2505b16e9afd8a015eab105affdc643cd60c055212b088b41ad49743ec60aa  ./docs/figures/model-comparison.webp
 2f0d164d0556d7e939acc7e1a858f1ccc45ed2755f9d851f39a6d5692868a761  ./docs/figures/naive-bayes.webp
 3f0b3eb670a8c38454d5c979aa7eeec1fc6f8ee48abc2fa2365bba961db0d5f0  ./docs/figures/navonmesh-poster.webp
+fb8d3ba3b33f6004f9878fff81679f1878e4711bd42d884fbaf3991536b13d35  ./docs/figures/study-and-prototype.svg
 5264cf80ab2ef65d70530941711d7c30689aa91c174616aedd53bad563991603  ./docs/figures/tree-depth.webp
 e629235d3db1d927faf4da9cf57517af71a534bf9106893d01447f0b5a6564f7  ./docs/hardware/a4h-display-bench.webp
 d6f79f9c878c188882a4ecf31abaf103bafcf21dc8bb330bf496da609db3060f  ./docs/hardware/a4h-ecg-bench.webp
